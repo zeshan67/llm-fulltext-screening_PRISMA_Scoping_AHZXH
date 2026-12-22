@@ -1,0 +1,6 @@
+pdfs/
+texts/
+results/
+*.pdf
+__pycache__/
+.venv/
