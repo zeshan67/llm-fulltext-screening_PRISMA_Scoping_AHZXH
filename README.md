@@ -93,3 +93,7 @@ Both models judged 8 of the 10 papers to meet all eight criteria. That looks len
 - Scanned PDFs come out empty because OCR is off. `convert_log.json` flags them.
 - Papers over 40,000 characters are cut. Criteria judged late in a long paper may then come out *cannot tell*.
 - The prompt is written for this review's criteria. Using it for another review means rewriting `prompt.py` and validating it again.
+
+## License
+
+MIT (see LICENSE).
